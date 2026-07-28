@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋, I'm Vanga Nithin Dev
 
-<!--
-**nithindev-01/nithindev-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Data Analytics Enthusiast
 
-Here are some ideas to get you started:
+🐍 Python • 📊 Power BI • 🗄 SQL • 💻 C++ • 📈 Data Visualization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 Who am I?
+
+Computer Science graduate with experience at **Bharat Electronics Limited (BEL)**, passionate about software development, data analytics, and building impactful solutions.
+
+---
+
+### 🚀 Currently
+
+- Learning Machine Learning & Generative AI
+- Building Data Analytics Projects
+- Exploring Python Automation
+
+---
+
+### 🛠 Tech Stack
+
+Python • SQL • C++ • Java • JavaScript
+
+Pandas • NumPy • Matplotlib • Seaborn • BeautifulSoup
+
+Power BI • MySQL • MongoDB • Git • GitHub
+
+---
+
+### 📬 Connect
+
+📧 **vanganithindev01@gmail.com**
+
+💼 **LinkedIn**
+www.linkedin.com/in/vanga-nithin-dev
