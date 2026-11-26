@@ -1,48 +1,21 @@
-## Profile snapshot
+# 💫 About Me:
+🔭 I'm currently working on end-to-end ML projects: model training, MLflow tracking, and Streamlit deployment<br>👯 I'm looking to collaborate on data science, ML, and NLP projects<br>🌱 I'm currently learning Generative AI, LLMs, and MLOps<br>💬 Ask me about Python, SQL, machine learning, EDA, and building Streamlit apps<br>⚡ Fun fact: Before data science, I built a C++ radar controller handling 514 control messages at Bharat Electronics Limited
 
-<div align="center">
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=nithindev-01&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98597632%3Fu%3D2f1809bdd32f57f98283a098e0c1d0f804ff4cf6%26v%3D4" alt="nithindev-01 hero visual" />
-</p>
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/vanga-nithin-dev/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@vanganithindev01) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vanganithindev01@gmail.com) 
 
-<p><b>Data Science Enthusiast</b></p>
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=plastic&logo=anaconda&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=plastic&logo=Qt&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=plastic&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=plastic&logo=kubernetes&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=nithindev-01&theme=rose&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=nithindev-01&theme=rose&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=nithindev-01&theme=rose&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-</div>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
 
-## About
+---
+[![](https://komarev.com/ghpvc/?username=nithindev-01&icon=0&color=1)](https://visitcount.itsvg.in)
 
-> 🔭 I'm currently working on end-to-end ML projects: model training, MLflow tracking, and Streamlit deployment
-👯 I'm looking to collaborate on data science, ML, and NLP projects
-🤝 I'm looking for help with MLOps and taking models to production (DVC, Docker, CI/CD)
-🌱 I'm currently learning Generative AI, LLMs, and MLOps
-💬 Ask me about Python, SQL, machine learning, EDA, and building Streamlit apps
-⚡ Fun fact: Before data science, I built a C++ radar controller handling 514 control messages at Bharat Electronics Limited
-
-## Core toolkit
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=nithindev-01&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98597632%3Fu%3D2f1809bdd32f57f98283a098e0c1d0f804ff4cf6%26v%3D4" alt="nithindev-01 stack visual" />
-</p>
-
-## Selected work
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=nithindev-01&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98597632%3Fu%3D2f1809bdd32f57f98283a098e0c1d0f804ff4cf6%26v%3D4" alt="nithindev-01 projects visual" />
-</p>
-
-## Let’s connect
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=nithindev-01&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98597632%3Fu%3D2f1809bdd32f57f98283a098e0c1d0f804ff4cf6%26v%3D4" alt="nithindev-01 social visual" />
-</p>
-
-<a href="https://github.com/nithindev-01">GitHub</a>
-
-## Activity
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=nithindev-01&theme=satan" alt="nithindev-01 contribution activity" />
-</p>
-
-<p align="center"><sub>Vanga Nithin Dev · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-danv">Recruiter-ready</a> template by <a href="https://www.gitskins.com/creators/itzz-shantanu">@itzz-shantanu</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
