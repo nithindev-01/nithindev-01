@@ -6,17 +6,18 @@
   <img src="https://www.gitskins.com/api/section/hero?username=nithindev-01&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98597632%3Fu%3D2f1809bdd32f57f98283a098e0c1d0f804ff4cf6%26v%3D4" alt="nithindev-01 hero visual" />
 </p>
 
-<p><b>Frontend or full-stack engineer</b></p>
+<p><b>Data Science Enthusiast</b></p>
 
 </div>
 
 ## About
 
-> Building useful things and learning in public.
-
-- 👥 **0** followers · **1** following
-
-*Small, useful work over vague claims.*
+> 🔭 I'm currently working on end-to-end ML projects: model training, MLflow tracking, and Streamlit deployment
+👯 I'm looking to collaborate on data science, ML, and NLP projects
+🤝 I'm looking for help with MLOps and taking models to production (DVC, Docker, CI/CD)
+🌱 I'm currently learning Generative AI, LLMs, and MLOps
+💬 Ask me about Python, SQL, machine learning, EDA, and building Streamlit apps
+⚡ Fun fact: Before data science, I built a C++ radar controller handling 514 control messages at Bharat Electronics Limited
 
 ## Core toolkit
 
